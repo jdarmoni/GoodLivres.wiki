@@ -1,4 +1,6 @@
 Welcome to the GoodLivres wiki!
+GoodLivres, a social media platform for books! Users can search, share and shelf books, plus add their own reviews.
+
 
 # MVP List
 
@@ -25,4 +27,5 @@ Toggle 'read' state ('will read, have read, etc')
 ### 7. Production README (04/04/2019, 0.5 days)
 
 **Bonus**: Search across multiple models
+
 **Bonus**: Tags
