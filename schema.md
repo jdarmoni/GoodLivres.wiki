@@ -9,6 +9,7 @@
 | session_token | string | not null  |
 | timestamps  |  string | not null  |
 
+
 index on username, unique: true
 
 index on session_token, unique: true
@@ -22,6 +23,8 @@ index on session_token, unique: true
 |  author_string | string  | not null  |
 | timestamps  |  string | not null  |
 | bookshelf_id  |  integer | allow_nil  |
+| published_date | integer | not null  |
+| pages | integer | not null  |
 
 
 ### comments
