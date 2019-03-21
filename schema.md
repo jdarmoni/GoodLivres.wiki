@@ -22,9 +22,16 @@ index on session_token, unique: true
 |  description | string  |  not null |
 |  author_string | string  | not null  |
 | timestamps  |  string | not null  |
-| bookshelf_id  |  integer | allow_nil  |
 | published_date | integer | allow null  |
 | pages | integer | allow null  |
+
+### shelvings
+
+| Column Name  | data type  | details  |
+|---|---|---|
+|  book_id | integer | not null  |
+|  bookshelf_id | integer  | not null  |
+| timestamp  |  string | not null  |
 
 
 ### comments
@@ -33,6 +40,7 @@ index on session_token, unique: true
 |---|---|---|
 |  content | string | not null  |
 |  author_id | integer  | not null  |
+|  book_id | integer  | not null  |
 | timestamp  |  string | not null  |
 | review_id  |  integer | not null  |
 
@@ -48,6 +56,7 @@ author_id references users
 | content | string |  allow null  |
 | author_id |  integer  |   not null      |
 | timestamp  |  string         |         not null|
+|  book_id | integer  | not null  |
 | rating |  integer  |   allow null      |
 
 author_id references users
@@ -61,5 +70,6 @@ index on author_id
 |---|-----------|---------|
 | book_id  |  integer   |  allow_nil |
 | title  |  string   |  not null |
-
+|  name | string  | not null  |
+|  description | string  | not null  |
 | timestamp  |  string  |  not null|
