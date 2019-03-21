@@ -45,9 +45,10 @@ author_id references users
 
 | Column Name  | data type | details |
 |---|-----------|---------|
-| content | string |  not null  |
+| content | string |  allow null  |
 | author_id |  integer  |   not null      |
 | timestamp  |  string         |         not null|
+| rating |  integer  |   allow null      |
 
 author_id references users
 
