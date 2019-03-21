@@ -60,4 +60,6 @@ index on author_id
 |  Column Name | data type | details |
 |---|-----------|---------|
 | book_id  |  integer   |  allow_nil |
+| title  |  string   |  not null |
+
 | timestamp  |  string  |  not null|
