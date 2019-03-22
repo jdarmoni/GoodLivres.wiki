@@ -8,6 +8,8 @@
 |  password_digest | string  | not null  |
 | session_token | string | not null  |
 | timestamps  |  string | not null  |
+| bookshelf_ids  |  array | not null  |
+
 
 
 index on username, unique: true
