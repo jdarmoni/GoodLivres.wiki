@@ -21,7 +21,8 @@
         author: "Alexandre Dumas",
         description: "Les Trois Mousquetaires forment le plus divertissant des romans d’aventures. Leurs personnages, Athos, Porthos, Aramis et d’Artagnan, sont sortis des bibliothèques pour descendre dans la rue. Ils ont enseigné l’insolence et l’amitié à beaucoup de jeunes Français qui ont aussi découvert les fatalités de l’amour en rêvant aux belles épaules de Milady et à ses regards de perdition",
         pages: 617,
-        published_date: 3333
+        published_date: 3333,
+        review_id: 3
       },
       2: {
         id: 2,
@@ -38,13 +39,13 @@
         id: 1,
         content: "Good review, edgerton. This comment is not a review!",
         author_id: 1,
-        review_id: 1,
-        book_id: 1
+        review_id: 1
       }
     },
     reviews: {
       1: {
         id: 1,
+        comment_id: 1,
         content: "Je trouve que les Trois Mousquetaries est un peux trop long, mais c'est amusant.",
         book_id: 1,
         rating: 4,
