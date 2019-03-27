@@ -7,9 +7,12 @@ GoodLivres, a social media platform for books! Users can search, share and shelf
 ### 1. Hosting on Heroku (03/26/2019)
 
 ### 2. New account creation, login, and guest/demo login (03/28/2019, 2 days)
+
 Users can sign up, sign in, log out
+
 Users can use a demo login to try the site
-Users can't use certain features without logging in (creating chirps & likes)
+
+Users can't use certain features without logging in 
 
 ### 3. Books (03/30/2019, 2 days)
 Logged in users can search books
