@@ -14,11 +14,11 @@ Users can use a demo login to try the site
 
 Users can't use certain features without logging in 
 
-### 3. Books (03/30/2019, 2 days)
-Logged in users can search books
-
-### 4. Bookshelves (04/01/2019, 2 days)
+### 3. Bookshelves (03/30/2019, 2 days)
 Users can add books to bookshelves according to 'read', 'want to read', or a title of their choosing
+
+### 4. Books (04/01/2019, 2 days)
+Logged in users can search books
 
 ### 5. Reviews (04/03/2019, 2 days)
 Users can review a book
