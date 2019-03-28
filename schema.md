@@ -71,6 +71,7 @@ index on author_id
 |  Column Name | data type | details |
 |---|-----------|---------|
 | title  |  string   |  not null |
+| book_id  |  integer   |  not null |
 |  name | string  | not null  |
 |  description | string  | not null  |
 | timestamp  |  string  |  not null|
